@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["day*", "xtask"]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.100"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+pedantic = { level = "warn", priority = -1 }

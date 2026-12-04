@@ -1,0 +1,4 @@
+[alias]
+ci = "run -q -p xtask -- ci"
+day = "run -q -p xtask -- day"
+start = "run -q -p xtask -- start"
